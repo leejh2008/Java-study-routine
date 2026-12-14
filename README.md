@@ -39,7 +39,7 @@
 ## ▶️ 如何运行
 
 1. 安装 JDK（建议 8 及以上）。
-2. 克隆仓库：`git clone https://github.com/leejh2008/lanqiao-csdn-programm.git`
+2. 克隆仓库：`git clone https://github.com/leejh2008/Java-study-routine.git`
 3. 用 IntelliJ IDEA 打开，将 `src` 设为源码目录，运行对应类的 `main` 方法。
 4. 提交到在线评测（洛谷 / 蓝桥云课）时，需要把类名改为 `Main`，并去掉 `package` 声明。
 
